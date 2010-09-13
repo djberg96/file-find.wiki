@@ -79,7 +79,7 @@ Skips files or directories that match the string provided as an argument.
 If the value passed is an integer, this option limits searches to files that match the size, in bytes, exactly. If a string is passed, you can use the standard comparable operators to match files, e.g. ">= 200" would limit searches to files greater than or equal to 200 bytes.
 
 * user
-Limits searches to files that belong to a specific user, where the user can be either a user name or an ID. Not currently supported on MS Windows.
+Limits searches to files that belong to a specific user, where the user can be either a user name or an ID.
 
 h2. Other Methods
 
