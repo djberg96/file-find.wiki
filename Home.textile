@@ -68,7 +68,6 @@ The starting path(s) for the search. The default is the current directory. This 
 
 * perm
 Limits searches to files which have permissions that match the octal value that you provide. For purposes of this comparison, only the user, group, and world settings are used. Do not use a leading 0 in the values that you supply, e.g. use 755 not 0755. You may optionally use symbolic permissions, e.g. "g+rw", "u=rwx", etc.
-
 Not currently supported on MS Windows.
 
 * previous
