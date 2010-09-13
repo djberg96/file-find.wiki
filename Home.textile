@@ -7,7 +7,7 @@ h2. Installation
 h2. Synopsis
 
 <pre>
-# Find all files ending in '.rb', do not follow symlinks, and only search
+# Find all files ending in '.rb', do not follow symlinks, skip directories, and only search
 # the two paths provided (and their subdirectories).
 #
 rule = File::Find.new(
