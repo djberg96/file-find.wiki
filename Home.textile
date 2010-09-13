@@ -40,7 +40,7 @@ Controls the behavior of how symlinks are followed. If set to true (the default)
 Limits searches to specific types of files. The possible values here are those returned by the <tt>File.ftype</tt> method.
 
 * group
-Limits searches to files that belong to a specific group, where the group can be either a group name or ID. Not currently supported on MS Windows.
+Limits searches to files that belong to a specific group, where the group can be either a group name or ID.
 
 * inum
 Limits search to a file with a specific inode number. Ignored on MS Windows.
