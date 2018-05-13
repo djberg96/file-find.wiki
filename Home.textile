@@ -1,4 +1,4 @@
-The file-find library is a way to find files on your computer's filesystem. It is superior to the <i>find</i> library that ships with Ruby's standard library.
+The file-find library is a way to find files on your computer's filesystem. It is superior to the <i>find</i> library that ships with Ruby's standard library in that it allows you to setup "rules" as objects, which you can restrict in various ways, and reuse as needed.
 
 h2. Installation
 
