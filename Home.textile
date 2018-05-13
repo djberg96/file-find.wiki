@@ -11,10 +11,10 @@ h2. Synopsis
 # search the two paths provided (and their subdirectories).
 #
 rule = File::Find.new(
-   :pattern    => "*.rb",
-   :follow     => false,
-   :path       => ['/usr/local/lib', '/opt/local/lib'],
-   :directory? => false
+  :pattern    => "*.rb",
+  :follow     => false,
+  :path       => ['/usr/local/lib', '/opt/local/lib'],
+  :directory? => false
 )
 
 rule.find{ |f|
