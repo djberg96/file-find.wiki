@@ -9,7 +9,7 @@ h2. Synopsis
 ```ruby
 # Find all files ending in '.rb', do not follow symlinks, skip directories, and only
 # search the two paths provided (and their subdirectories).
-#
+
 rule = File::Find.new(
   :pattern    => "*.rb",
   :follow     => false,
