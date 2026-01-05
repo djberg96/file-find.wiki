@@ -10,4 +10,4 @@ Threading/Fibers will NOT help here because:
 
 * GIL limitations - While Ruby releases the GIL during I/O, the actual I/O on SSDs is so fast that threads spend more time fighting for the GIL than waiting on I/O.
 
-In benchmarks, threaded versions were at best about the same, and at worst about 25% slower.
+In benchmarks, threaded versions were at best about the same, and at worst about 25% slower. IO operations just don't benefit from threads or parallelism, not with modern hardware.
